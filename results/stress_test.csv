@@ -1,0 +1,13 @@
+incidents,fleet_size,method,weighted_cost,max_initial_eta_min
+4,2,insertion,19024.28,21.8
+4,2,insertion+search,18926.31,21.55
+4,2,exact_dp,18406.94,20.8
+6,3,insertion,27215.66,24.05
+6,3,insertion+search,26881.51,23.51
+6,3,exact_dp,26003.48,22.01
+8,4,insertion,34863.65,24.45
+8,4,insertion+search,34239.76,23.3
+8,4,exact_dp,33160.66,22.35
+10,5,insertion,40547.64,25.11
+10,5,insertion+search,39892.54,23.7
+10,5,exact_dp,38413.4,22.47

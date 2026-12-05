@@ -4,7 +4,7 @@ import random
 import re
 from pathlib import Path
 
-from dispatch.graph import Graph 
+from dispatch.graph import Graph
 
 from .models import Ambulance, Hospital, Incident
 
@@ -24,7 +24,6 @@ def _read(path):
 
 
 def largest_scc(g):
-    # Kosaraju: nodes that can all reach each other (real roads have one-way streets)
     n = len(g)
     seen, order = [False] * n, []
     for s in range(n):
@@ -75,7 +74,6 @@ class City:
         self._stations = _read(d / "stations.json")["stations"]
 
     def snap(self, lat, lon):
-        # nearest road node that is connected both ways to the main network
         nid = self.graph.nearest_node(lat, lon)
         if nid in self._ok:
             return nid
@@ -87,21 +85,23 @@ class City:
         return min(self.nodes, key=gap)
 
     def hospitals(self):
-        # fresh objects each call, so experiments do not share bed counts
         return [Hospital(h["name"], self.snap(h["lat"], h["lon"]), h["capacity"],
                          h["occupied"], h["trauma"]) for h in self._hospitals]
 
     def ambulances(self, count, seed=1):
-        # based at real stations; extra ambulances reuse stations in turn
+        # FIX: Ensure unique stations to prevent spatial index duplicates
         rng = random.Random(seed)
         bases = [self.snap(s["lat"], s["lon"]) for s in self._stations]
-        if not bases:
-            bases = [h.node for h in self.hospitals()]
+        bases = list(set(bases)) # remove duplicates from snapping
+        
+        # If we need more ambulances than stations, snap to random distinct road nodes
+        while len(bases) < count:
+            bases.append(rng.choice(self.nodes))
+            
         rng.shuffle(bases)
-        return [Ambulance(i + 1, bases[i % len(bases)], bases[i % len(bases)]) for i in range(count)]
+        return [Ambulance(i + 1, bases[i], bases[i]) for i in range(count)]
 
     def incidents(self, count, seed=2, start=8.5 * 3600, spread=0.0):
-        # generated: severity mix 20% critical, 30% serious, 50% minor
         rng = random.Random(seed)
         return [Incident(i + 1, rng.choice(self.nodes), rng.choices((1, 2, 3), (2, 3, 5))[0],
                          start + rng.uniform(0, spread)) for i in range(count)]

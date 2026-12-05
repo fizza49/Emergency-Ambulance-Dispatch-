@@ -1,6 +1,4 @@
 # Experiments for the report: CSV tables and graphs in results/
-#   python scripts/experiments_dispatch.py          full run
-#   python scripts/experiments_dispatch.py --quick  fewer trials
 import argparse
 import csv
 import math
@@ -56,13 +54,17 @@ def timed(fn, *args):
 
 
 def matching_quality(city, trials):
-    # same ETAs for every method, all ambulances considered
     sizes, rows = [2, 4, 6, 8, 12], []
     d = Dispatcher(city.graph, candidates=None)
     for n in sizes:
         data = {m: {"total": [], "critical": [], "worst": []} for m in METHODS}
         for t in range(trials):
-            calls = sorted(city.incidents(n, seed=100 + t), key=lambda c: (c.severity, c.id))
+            calls = city.incidents(n, seed=100 + t)
+            # Only force critical if n >= 4 to avoid 50% critical at n=2
+            if n >= 4:
+                calls[0].severity = 1
+            calls = sorted(calls, key=lambda c: (c.severity, c.id))
+            
             fleet = city.ambulances(n + 3, seed=200 + t)
             eta, _ = d.cost_matrix(calls, fleet, NOW)
             cost = [[WEIGHT[c.severity] * e for e in row] for c, row in zip(calls, eta)]
@@ -81,6 +83,47 @@ def matching_quality(city, trials):
                              (4, "matching_worst", "mean worst ETA (min)")):
         series = {m: [r[col] if r[col] != "" else math.nan for r in rows if r[1] == m] for m in METHODS}
         plot(name, sizes, series, "incidents in batch", label, "Assignment methods: " + label)
+
+
+def stress_test(city, trials):
+    sizes, rows = [4, 6, 8, 10], []
+    d = Dispatcher(city.graph, candidates=None)
+    
+    for n in sizes:
+        fleet_count = n // 2
+        methods = ["insertion", "insertion+search", "exact_dp"]
+        data = {m: {"total": [], "max_eta": []} for m in methods}
+                
+        for t in range(trials):
+            calls = sorted(city.incidents(n, seed=400 + t), key=lambda c: (c.severity, c.id))
+            fleet = city.ambulances(fleet_count, seed=500 + t)
+            
+            start = [[d.eta(a.node, c.node, NOW)[1] for c in calls] for a in fleet]
+            between = [[d.eta(p.node, c.node, NOW)[1] if i != j else 0.0 for j, c in enumerate(calls)] for i, p in enumerate(calls)]
+            weight = [WEIGHT[c.severity] for c in calls]
+            
+            cost_ins, routes_ins = backlog.insertion(start, between, weight)
+            cost_search, routes_search = backlog.heuristic(start, between, weight)
+            cost_ex, routes_ex = backlog.exact_dp(start, between, weight)
+            
+            data["insertion"]["total"].append(cost_ins)
+            data["insertion+search"]["total"].append(cost_search)
+            data["exact_dp"]["total"].append(cost_ex)
+            
+            max_eta_ins = max(start[a_idx][route[0]] for a_idx, route in enumerate(routes_ins) if route)
+            max_eta_search = max(start[a_idx][route[0]] for a_idx, route in enumerate(routes_search) if route)
+            max_eta_ex = max(start[a_idx][route[0]] for a_idx, route in enumerate(routes_ex) if route)
+            
+            data["insertion"]["max_eta"].append(max_eta_ins / 60.0)
+            data["insertion+search"]["max_eta"].append(max_eta_search / 60.0)
+            data["exact_dp"]["max_eta"].append(max_eta_ex / 60.0)
+            
+        for m in methods:
+            rows.append([n, fleet_count, m, round(st.mean(data[m]["total"]), 2), round(st.mean(data[m]["max_eta"]), 2)])
+                         
+    save("stress_test", ["incidents", "fleet_size", "method", "weighted_cost", "max_initial_eta_min"], rows)
+    series = {m: [r[3] for r in rows if r[2] == m] for m in methods}
+    plot("stress_test_cost", sizes, series, "incidents", "weighted cost", "Stress Test: Backlog Scarcity")
 
 
 def matching_runtime(trials):
@@ -118,24 +161,32 @@ def spatial_runtime(trials):
 
 
 def candidate_tradeoff(city, trials):
-    # how often do the k straight-line nearest contain the true fastest ambulance
     ks, fleet_size = [1, 2, 3, 5, 8], 20
     d = Dispatcher(city.graph, candidates=None)
     samples = []
-    for t in range(trials * 2):
+    
+    for t in range(trials):
         call = city.incidents(1, seed=300 + t)[0]
         fleet = city.ambulances(fleet_size, seed=400 + t)
         eta, _ = d.cost_matrix([call], fleet, NOW)
         pts = [d._xy(a.node) + (j,) for j, a in enumerate(fleet)]
-        samples.append((eta[0], BruteIndex(pts), d._xy(call.node)))
+        idx = BruteIndex(pts)
+        samples.append((eta[0], idx, d._xy(call.node)))
+        
     rows = []
     for k in ks:
         hit, extra = 0, []
-        for eta, idx, (x, y) in samples:
-            got = min(eta[j] for j in idx.nearest(x, y, k))
-            hit += got <= min(eta) + 1e-9
-            extra.append((got - min(eta)) / 60)
+        for eta_row, idx, (x, y) in samples:
+            nearest_keys = idx.nearest(x, y, k)
+            best_eta_k = min(eta_row[j] for j in nearest_keys)
+            absolute_best_eta = min(eta_row)
+            
+            if best_eta_k <= absolute_best_eta + 1e-9:
+                hit += 1
+            extra.append((best_eta_k - absolute_best_eta) / 60.0)
+            
         rows.append([k, round(100 * hit / len(samples), 2), round(st.mean(extra), 3)])
+        
     save("candidate_tradeoff", ["k", "best_found_percent", "extra_eta_min"], rows)
     plot("candidates_recall", ks, {"fastest ambulance found": [r[1] for r in rows]},
          "k candidates routed", "percent", "Speed vs optimality of candidate pruning")
@@ -177,23 +228,43 @@ def backlog_experiment(city, trials):
 
 
 def load_conditions(city, trials):
-    # end-to-end decision time and response time as the number of calls grows
     sizes, rows = [2, 5, 10, 20], []
     for n in sizes:
-        ms, eta, crit, nobed = [], [], [], 0
+        ms_total, ms_routing, ms_hosp = [], [], []
+        eta, crit, nobed = [], [], 0
+        
         for t in range(max(3, trials // 4)):
             calls = city.incidents(n, seed=700 + t)
+            if n >= 4:
+                calls[0].severity = 1
             sev = {c.id: c.severity for c in calls}
             d = Dispatcher(city.graph, city.hospitals())
-            out, took = timed(d.assign, calls, city.ambulances(25, seed=800 + t))
-            ms.append(took)
+            fleet = city.ambulances(25, seed=800 + t)
+            
+            out, took = timed(d.assign, calls, fleet)
+            ms_total.append(took)
+            
+            free = [a for a in fleet if a.free]
+            _, took_route = timed(d.cost_matrix, calls[:len(free)], free, NOW)
+            ms_routing.append(took_route)
+            
+            h_time = 0
+            for a in out:
+                inc = next(c for c in calls if c.id == a.incident)
+                _, t_h = timed(d.choose_hospital, inc, NOW + a.eta)
+                h_time += t_h
+            ms_hosp.append(h_time)
+            
             eta += [a.eta / 60 for a in out]
             crit += [a.eta / 60 for a in out if sev[a.incident] == 1]
             nobed += sum(a.hospital is None for a in out)
-        rows.append([n, round(st.mean(ms), 2), round(st.mean(eta), 3),
+            
+        rows.append([n, round(st.mean(ms_total), 2), round(st.mean(ms_routing), 2), 
+                     round(st.mean(ms_hosp), 2), round(st.mean(eta), 3),
                      round(st.mean(crit), 3) if crit else "", nobed])
-    save("load", ["incidents", "decision_ms", "mean_eta_min", "critical_eta_min", "no_bed"], rows)
-    plot("load_decision_time", sizes, {"dispatcher": [r[1] for r in rows]},
+                     
+    save("load_profile", ["incidents", "total_ms", "routing_ms", "hospital_ms", "mean_eta_min", "critical_eta_min", "no_bed"], rows)
+    plot("load_decision_time", sizes, {"total": [r[1] for r in rows], "routing": [r[2] for r in rows]},
          "incidents in batch", "ms", "End-to-end decision time (25 ambulances)")
 
 
@@ -202,11 +273,12 @@ def main():
     ap.add_argument("--data", default=None)
     ap.add_argument("--quick", action="store_true")
     args = ap.parse_args()
-    trials = 8 if args.quick else 30
+    trials = 8 if args.quick else 100
     OUT.mkdir(exist_ok=True)
     city = City(args.data)
     print("graph: %d nodes, %d directed edges" % (len(city.graph), len(city.graph.eu)))
     steps = [("matching quality", lambda: matching_quality(city, trials)),
+             ("stress test (scarcity)", lambda: stress_test(city, trials)),
              ("matching runtime", lambda: matching_runtime(trials)),
              ("spatial index", lambda: spatial_runtime(trials)),
              ("candidate trade-off", lambda: candidate_tradeoff(city, trials)),
