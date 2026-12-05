@@ -1,0 +1,47 @@
+{
+ "source": "openstreetmap",
+ "stations": [
+  {
+   "name": "Rescue 1122",
+   "lat": 33.613947,
+   "lon": 72.994501,
+   "osm_id": 2396965128
+  },
+  {
+   "name": "Edhi Centre",
+   "lat": 33.622327,
+   "lon": 73.066639,
+   "osm_id": 4901403903
+  },
+  {
+   "name": "Rescue 1122 Bahria Station",
+   "lat": 33.540896,
+   "lon": 73.115097,
+   "osm_id": 4975593621
+  },
+  {
+   "name": "Rescue 1122",
+   "lat": 33.572559,
+   "lon": 73.039308,
+   "osm_id": 6397285029
+  },
+  {
+   "name": "Rescue 1122",
+   "lat": 33.613852,
+   "lon": 72.994638,
+   "osm_id": 231296888
+  },
+  {
+   "name": "Rescue 1122",
+   "lat": 33.630028,
+   "lon": 73.073075,
+   "osm_id": 263744258
+  },
+  {
+   "name": "Rescue 15",
+   "lat": 33.605752,
+   "lon": 73.065291,
+   "osm_id": 498809441
+  }
+ ]
+}

@@ -1,0 +1,1355 @@
+{
+ "source": "openstreetmap (bed counts partly estimated)",
+ "hospitals": [
+  {
+   "name": "Ali Medical Centre",
+   "lat": 33.710474,
+   "lon": 73.041764,
+   "capacity": 51,
+   "occupied": 37,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 240218764
+  },
+  {
+   "name": "Poly Clinic Hospital",
+   "lat": 33.721101,
+   "lon": 73.082805,
+   "capacity": 52,
+   "occupied": 28,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 253018400
+  },
+  {
+   "name": "CMH",
+   "lat": 33.581641,
+   "lon": 73.049263,
+   "capacity": 60,
+   "occupied": 26,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 255764767
+  },
+  {
+   "name": "Healthways",
+   "lat": 33.595277,
+   "lon": 73.057514,
+   "capacity": 56,
+   "occupied": 31,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 255954369
+  },
+  {
+   "name": "Islamabad International \u064eDental Hospital and College",
+   "lat": 33.705438,
+   "lon": 73.079439,
+   "capacity": 60,
+   "occupied": 42,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 297648462
+  },
+  {
+   "name": "PAF Hospital",
+   "lat": 33.715618,
+   "lon": 73.017044,
+   "capacity": 20,
+   "occupied": 11,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 312719028
+  },
+  {
+   "name": "Safari Hospital",
+   "lat": 33.5732,
+   "lon": 73.106369,
+   "capacity": 24,
+   "occupied": 9,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 1362714223
+  },
+  {
+   "name": "Shakeela Shabir Hospital",
+   "lat": 33.645415,
+   "lon": 73.175398,
+   "capacity": 60,
+   "occupied": 38,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 1668718996
+  },
+  {
+   "name": "Begam Jan Hospital",
+   "lat": 33.645369,
+   "lon": 73.174453,
+   "capacity": 60,
+   "occupied": 47,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 1668719004
+  },
+  {
+   "name": "International Islamic Medical Centre",
+   "lat": 33.707021,
+   "lon": 73.078075,
+   "capacity": 51,
+   "occupied": 32,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 1707177004
+  },
+  {
+   "name": "Bilquis Memorial Hospital",
+   "lat": 33.692479,
+   "lon": 73.030179,
+   "capacity": 60,
+   "occupied": 38,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 2147104935
+  },
+  {
+   "name": "Nawaz Memorial",
+   "lat": 33.563595,
+   "lon": 73.081176,
+   "capacity": 60,
+   "occupied": 21,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 2382402089
+  },
+  {
+   "name": "Chinese",
+   "lat": 33.60981,
+   "lon": 73.009067,
+   "capacity": 57,
+   "occupied": 21,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 2441070147
+  },
+  {
+   "name": "Iqbal Clinic",
+   "lat": 33.606605,
+   "lon": 73.016627,
+   "capacity": 15,
+   "occupied": 6,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 2445280289
+  },
+  {
+   "name": "nisar hospital",
+   "lat": 33.605917,
+   "lon": 73.018859,
+   "capacity": 33,
+   "occupied": 20,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 2452453305
+  },
+  {
+   "name": "Nghat Altrsound",
+   "lat": 33.60652,
+   "lon": 73.016804,
+   "capacity": 52,
+   "occupied": 25,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 2461171369
+  },
+  {
+   "name": "Brain Surgery Hospital",
+   "lat": 33.636573,
+   "lon": 73.077516,
+   "capacity": 60,
+   "occupied": 43,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 2606410068
+  },
+  {
+   "name": "NESCOM Hospital",
+   "lat": 33.649037,
+   "lon": 73.017412,
+   "capacity": 56,
+   "occupied": 25,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 2656259979
+  },
+  {
+   "name": "Unanimous Hospital and Laboratory",
+   "lat": 33.599873,
+   "lon": 73.128392,
+   "capacity": 37,
+   "occupied": 21,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 2668896365
+  },
+  {
+   "name": "Anwar Hospital",
+   "lat": 33.600152,
+   "lon": 73.037531,
+   "capacity": 60,
+   "occupied": 23,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 4082300074
+  },
+  {
+   "name": "Al Sadiq-Saad Shaheed Hospital",
+   "lat": 33.600049,
+   "lon": 73.037903,
+   "capacity": 60,
+   "occupied": 28,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 4082300079
+  },
+  {
+   "name": "Sohail Medical Clinic & Diagnostic Lab",
+   "lat": 33.650695,
+   "lon": 73.089497,
+   "capacity": 59,
+   "occupied": 47,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 4146428757
+  },
+  {
+   "name": "Patient Care Centre",
+   "lat": 33.610182,
+   "lon": 73.085502,
+   "capacity": 19,
+   "occupied": 12,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 4252478793
+  },
+  {
+   "name": "Dua Family Hospital",
+   "lat": 33.566509,
+   "lon": 73.137535,
+   "capacity": 39,
+   "occupied": 26,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 4533827300
+  },
+  {
+   "name": "Ali hospital",
+   "lat": 33.65753,
+   "lon": 73.058007,
+   "capacity": 56,
+   "occupied": 26,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 4581586890
+  },
+  {
+   "name": "Farid Family Hospital",
+   "lat": 33.598053,
+   "lon": 73.023756,
+   "capacity": 18,
+   "occupied": 10,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 4590878152
+  },
+  {
+   "name": "family hospital",
+   "lat": 33.614611,
+   "lon": 72.995514,
+   "capacity": 21,
+   "occupied": 11,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 4603298715
+  },
+  {
+   "name": "Emergency Holy Family Hospital",
+   "lat": 33.641543,
+   "lon": 73.057933,
+   "capacity": 37,
+   "occupied": 19,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 4666195507
+  },
+  {
+   "name": "Abrar Surgery",
+   "lat": 33.60212,
+   "lon": 73.031744,
+   "capacity": 13,
+   "occupied": 9,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 4692624592
+  },
+  {
+   "name": "PAEC General Hospital",
+   "lat": 33.652225,
+   "lon": 73.015869,
+   "capacity": 12,
+   "occupied": 5,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 4715980289
+  },
+  {
+   "name": "\u0633\u06cc\u0646\u0679 \u062c\u0648\u0632\u0641 \u06c1\u0627\u0633\u067e\u06cc\u0633",
+   "lat": 33.615254,
+   "lon": 73.02658,
+   "capacity": 16,
+   "occupied": 8,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 4720409791
+  },
+  {
+   "name": "Maryam Hospital and Diagnostic Center",
+   "lat": 33.667721,
+   "lon": 72.998151,
+   "capacity": 60,
+   "occupied": 31,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 4880197909
+  },
+  {
+   "name": "Al Ain International Specialist Eye Hospital",
+   "lat": 33.686303,
+   "lon": 73.020807,
+   "capacity": 18,
+   "occupied": 10,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 4889677808
+  },
+  {
+   "name": "K R L General Hospital",
+   "lat": 33.677644,
+   "lon": 73.031829,
+   "capacity": 29,
+   "occupied": 20,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 4889677811
+  },
+  {
+   "name": "National Institute for Handicapped",
+   "lat": 33.696041,
+   "lon": 73.041279,
+   "capacity": 35,
+   "occupied": 17,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 4899052823
+  },
+  {
+   "name": "National Institute of Rehabilitation Medicine",
+   "lat": 33.696326,
+   "lon": 73.041906,
+   "capacity": 39,
+   "occupied": 19,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 4899052824
+  },
+  {
+   "name": "Urgent Medical Diagnostics Centre",
+   "lat": 33.641817,
+   "lon": 73.078287,
+   "capacity": 47,
+   "occupied": 32,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 4899252258
+  },
+  {
+   "name": "Gulf Medical Centre",
+   "lat": 33.635312,
+   "lon": 73.076541,
+   "capacity": 22,
+   "occupied": 9,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 4899417042
+  },
+  {
+   "name": "Ahmad Medical Complex",
+   "lat": 33.633878,
+   "lon": 73.076958,
+   "capacity": 60,
+   "occupied": 23,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 4899417047
+  },
+  {
+   "name": "Eidhi",
+   "lat": 33.635471,
+   "lon": 73.066131,
+   "capacity": 17,
+   "occupied": 9,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 4942271323
+  },
+  {
+   "name": "Federal Government Dispensary(FGD)- P Block",
+   "lat": 33.735087,
+   "lon": 73.093706,
+   "capacity": 54,
+   "occupied": 23,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 4943934765
+  },
+  {
+   "name": "Islamabad Private Hospital",
+   "lat": 33.726387,
+   "lon": 73.088283,
+   "capacity": 60,
+   "occupied": 26,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 4954380782
+  },
+  {
+   "name": "Kulsum International Hospital",
+   "lat": 33.718091,
+   "lon": 73.072752,
+   "capacity": 55,
+   "occupied": 23,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 4954775564
+  },
+  {
+   "name": "Life Care international Hospital",
+   "lat": 33.676802,
+   "lon": 73.01531,
+   "capacity": 60,
+   "occupied": 41,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 4958569728
+  },
+  {
+   "name": "IHS - Hospital for Children",
+   "lat": 33.68625,
+   "lon": 73.005654,
+   "capacity": 48,
+   "occupied": 30,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 4961843228
+  },
+  {
+   "name": "OGDCL Medical Centre",
+   "lat": 33.712958,
+   "lon": 73.037598,
+   "capacity": 22,
+   "occupied": 11,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 4963936784
+  },
+  {
+   "name": "Chohan Eye Hospital",
+   "lat": 33.709071,
+   "lon": 73.050378,
+   "capacity": 30,
+   "occupied": 10,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 4963977785
+  },
+  {
+   "name": "PNS Hafeez - Naval Hospital",
+   "lat": 33.719892,
+   "lon": 73.034346,
+   "capacity": 60,
+   "occupied": 29,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 4964168702
+  },
+  {
+   "name": "MEDICSi",
+   "lat": 33.714455,
+   "lon": 73.063559,
+   "capacity": 14,
+   "occupied": 6,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 4964226920
+  },
+  {
+   "name": "Beewell Hospital",
+   "lat": 33.710028,
+   "lon": 73.058265,
+   "capacity": 46,
+   "occupied": 36,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 4966256881
+  },
+  {
+   "name": "Amanat Eye hospital",
+   "lat": 33.722171,
+   "lon": 73.063908,
+   "capacity": 60,
+   "occupied": 38,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 5091739723
+  },
+  {
+   "name": "Riphah International Dental Hospital University",
+   "lat": 33.65243,
+   "lon": 72.958421,
+   "capacity": 21,
+   "occupied": 7,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 5152915622
+  },
+  {
+   "name": "Reliance Hospital",
+   "lat": 33.550308,
+   "lon": 73.125628,
+   "capacity": 24,
+   "occupied": 10,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 5165252847
+  },
+  {
+   "name": "KKT Orthopedic Spine Center",
+   "lat": 33.624539,
+   "lon": 72.972623,
+   "capacity": 34,
+   "occupied": 12,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 5251807396
+  },
+  {
+   "name": "Railway Hospital",
+   "lat": 33.619143,
+   "lon": 73.034085,
+   "capacity": 60,
+   "occupied": 29,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 5259747058
+  },
+  {
+   "name": "Islamabad Diagnostics Center",
+   "lat": 33.66857,
+   "lon": 72.997198,
+   "capacity": 37,
+   "occupied": 19,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 5595279927
+  },
+  {
+   "name": "OT Complex CMH",
+   "lat": 33.578832,
+   "lon": 73.04671,
+   "capacity": 18,
+   "occupied": 7,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 5617897022
+  },
+  {
+   "name": "Abid Hospital",
+   "lat": 33.719107,
+   "lon": 73.075516,
+   "capacity": 60,
+   "occupied": 38,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 6178526685
+  },
+  {
+   "name": "Clinics and Diagnostics Hospital",
+   "lat": 33.645756,
+   "lon": 72.963734,
+   "capacity": 13,
+   "occupied": 8,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 6186225788
+  },
+  {
+   "name": "Ali Hospital",
+   "lat": 33.679457,
+   "lon": 73.033392,
+   "capacity": 44,
+   "occupied": 27,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 6199004686
+  },
+  {
+   "name": "Latif Health Centre",
+   "lat": 33.676462,
+   "lon": 73.015694,
+   "capacity": 23,
+   "occupied": 17,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 6208206588
+  },
+  {
+   "name": "Capital Institute of Health Sciences (CIHS)",
+   "lat": 33.673174,
+   "lon": 73.004025,
+   "capacity": 53,
+   "occupied": 38,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 6219159985
+  },
+  {
+   "name": "\u0646\u0648\u0631\u06cc \u06c1\u0633\u067e\u062a\u0627\u0644 \u0627\u0633\u0644\u0627\u0645 \u0622\u0628\u0627\u062f",
+   "lat": 33.699069,
+   "lon": 73.052962,
+   "capacity": 24,
+   "occupied": 17,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 6265094288
+  },
+  {
+   "name": "Clinic and Dignostic Centre",
+   "lat": 33.645671,
+   "lon": 72.963873,
+   "capacity": 28,
+   "occupied": 17,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 6432256681
+  },
+  {
+   "name": "Anwer Capital Hospital",
+   "lat": 33.645296,
+   "lon": 72.964119,
+   "capacity": 39,
+   "occupied": 29,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 6432414579
+  },
+  {
+   "name": "Surgical Centre Islamabad",
+   "lat": 33.714944,
+   "lon": 73.033315,
+   "capacity": 60,
+   "occupied": 27,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 6521223343
+  },
+  {
+   "name": "Zayneb Hospital",
+   "lat": 33.541893,
+   "lon": 73.155323,
+   "capacity": 28,
+   "occupied": 11,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 6658591445
+  },
+  {
+   "name": "Aziz Hospital",
+   "lat": 33.54145,
+   "lon": 73.149584,
+   "capacity": 60,
+   "occupied": 46,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 6658591446
+  },
+  {
+   "name": "Officers Family Ward CMH Rawalpindi",
+   "lat": 33.57774,
+   "lon": 73.047131,
+   "capacity": 29,
+   "occupied": 19,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 7015066185
+  },
+  {
+   "name": "Twin City Diagnostics",
+   "lat": 33.640755,
+   "lon": 73.078845,
+   "capacity": 45,
+   "occupied": 33,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 7230243994
+  },
+  {
+   "name": "Rahmat Noor Clinic",
+   "lat": 33.598373,
+   "lon": 73.046217,
+   "capacity": 60,
+   "occupied": 23,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 7284590738
+  },
+  {
+   "name": "HBS General Hospital",
+   "lat": 33.6448,
+   "lon": 73.172651,
+   "capacity": 16,
+   "occupied": 6,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 7417878942
+  },
+  {
+   "name": "Asia kidney hospital",
+   "lat": 33.559688,
+   "lon": 73.087582,
+   "capacity": 15,
+   "occupied": 8,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 8266905517
+  },
+  {
+   "name": "Max Health Hospital",
+   "lat": 33.697683,
+   "lon": 73.049199,
+   "capacity": 34,
+   "occupied": 15,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 8841662156
+  },
+  {
+   "name": "Testing Hospital Ismail",
+   "lat": 33.704091,
+   "lon": 73.056917,
+   "capacity": 60,
+   "occupied": 31,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 11068308487
+  },
+  {
+   "name": "Islamabad Specialists Clinic F-8 Markaz",
+   "lat": 33.711174,
+   "lon": 73.041779,
+   "capacity": 48,
+   "occupied": 34,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 11185339209
+  },
+  {
+   "name": "Advanced International Hospital G-8 Markaz",
+   "lat": 33.696385,
+   "lon": 73.050289,
+   "capacity": 60,
+   "occupied": 34,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 11217189672
+  },
+  {
+   "name": "PAF Hospital, Unit 2 Parking",
+   "lat": 33.707599,
+   "lon": 73.014859,
+   "capacity": 56,
+   "occupied": 24,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 11268713199
+  },
+  {
+   "name": "AT Skin & Aesthetic Clinic",
+   "lat": 33.521453,
+   "lon": 73.091647,
+   "capacity": 60,
+   "occupied": 47,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 11655758860
+  },
+  {
+   "name": "Shifa College of Dentistry",
+   "lat": 33.650019,
+   "lon": 73.095631,
+   "capacity": 23,
+   "occupied": 10,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 11669193623
+  },
+  {
+   "name": "Hakim KAZMI",
+   "lat": 33.578359,
+   "lon": 73.147003,
+   "capacity": 60,
+   "occupied": 38,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 11835524869
+  },
+  {
+   "name": "Mega Medical Complex",
+   "lat": 33.597299,
+   "lon": 73.046894,
+   "capacity": 60,
+   "occupied": 37,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 12056081581
+  },
+  {
+   "name": "Alam Hospital",
+   "lat": 33.630043,
+   "lon": 73.118917,
+   "capacity": 36,
+   "occupied": 16,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 12143774524
+  },
+  {
+   "name": "new gujjar khan medical store",
+   "lat": 33.652013,
+   "lon": 73.195424,
+   "capacity": 29,
+   "occupied": 19,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 12215025180
+  },
+  {
+   "name": "IIUI MEDICAL CENTRE",
+   "lat": 33.662189,
+   "lon": 73.021572,
+   "capacity": 18,
+   "occupied": 8,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 12229985624
+  },
+  {
+   "name": "Elaaj International Hospital Islamabad",
+   "lat": 33.630284,
+   "lon": 73.114992,
+   "capacity": 50,
+   "occupied": 23,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 12754325901
+  },
+  {
+   "name": "Health International Hospital",
+   "lat": 33.632785,
+   "lon": 73.113052,
+   "capacity": 16,
+   "occupied": 6,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 12754336401
+  },
+  {
+   "name": "noor generar hospital",
+   "lat": 33.668997,
+   "lon": 73.000412,
+   "capacity": 43,
+   "occupied": 25,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 12844548570
+  },
+  {
+   "name": "standard care hospital",
+   "lat": 33.550452,
+   "lon": 73.125658,
+   "capacity": 23,
+   "occupied": 9,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 13233399419
+  },
+  {
+   "name": "IDC",
+   "lat": 33.597961,
+   "lon": 73.04565,
+   "capacity": 24,
+   "occupied": 18,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 13240932685
+  },
+  {
+   "name": "AFIP Lboratory CMH Rawalpindi",
+   "lat": 33.579872,
+   "lon": 73.045914,
+   "capacity": 40,
+   "occupied": 25,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 13539488601
+  },
+  {
+   "name": "Bahria Town OPD Complex",
+   "lat": 33.541763,
+   "lon": 73.108516,
+   "capacity": 60,
+   "occupied": 35,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 13715619790
+  },
+  {
+   "name": "Toothwise by Dr Osama Razzaq",
+   "lat": 33.623628,
+   "lon": 73.107705,
+   "capacity": 24,
+   "occupied": 14,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 14274808554
+  },
+  {
+   "name": "Pakistan Institute for Medical Sciences (PIMS)",
+   "lat": 33.702206,
+   "lon": 73.052638,
+   "capacity": 14,
+   "occupied": 7,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 22328601
+  },
+  {
+   "name": "\u0646\u0648\u0631\u06cc \u06c1\u0633\u067e\u062a\u0627\u0644",
+   "lat": 33.699421,
+   "lon": 73.053552,
+   "capacity": 43,
+   "occupied": 28,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 22999246
+  },
+  {
+   "name": "Shifa International Hospital",
+   "lat": 33.675921,
+   "lon": 73.066795,
+   "capacity": 15,
+   "occupied": 5,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 23040333
+  },
+  {
+   "name": "Holy Family Hospital",
+   "lat": 33.64065,
+   "lon": 73.056939,
+   "capacity": 60,
+   "occupied": 23,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 23131106
+  },
+  {
+   "name": "Al Ihsan Hospital",
+   "lat": 33.598998,
+   "lon": 73.061187,
+   "capacity": 18,
+   "occupied": 12,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 23526696
+  },
+  {
+   "name": "DHQ Hospital",
+   "lat": 33.612652,
+   "lon": 73.052977,
+   "capacity": 39,
+   "occupied": 16,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 23615365
+  },
+  {
+   "name": "AFIC (Armed Forces Institute of Cardiology)",
+   "lat": 33.597147,
+   "lon": 73.044819,
+   "capacity": 18,
+   "occupied": 6,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 23615388
+  },
+  {
+   "name": "Mega Medical Complex,",
+   "lat": 33.597039,
+   "lon": 73.046901,
+   "capacity": 59,
+   "occupied": 30,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 23628336
+  },
+  {
+   "name": "CDA Hospital",
+   "lat": 33.716631,
+   "lon": 73.079999,
+   "capacity": 16,
+   "occupied": 12,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 23635809
+  },
+  {
+   "name": "Combined Military Hospital",
+   "lat": 33.580221,
+   "lon": 73.049903,
+   "capacity": 60,
+   "occupied": 24,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 26270386
+  },
+  {
+   "name": "Bilal Hospital",
+   "lat": 33.633851,
+   "lon": 73.078887,
+   "capacity": 41,
+   "occupied": 20,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 154535083
+  },
+  {
+   "name": "Nust Medical Center",
+   "lat": 33.644119,
+   "lon": 72.997872,
+   "capacity": 60,
+   "occupied": 33,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 209859224
+  },
+  {
+   "name": "Rawalpindi Institute of Cardiology",
+   "lat": 33.615593,
+   "lon": 73.080639,
+   "capacity": 19,
+   "occupied": 14,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 229815093
+  },
+  {
+   "name": "AFPGMI",
+   "lat": 33.581268,
+   "lon": 73.046056,
+   "capacity": 48,
+   "occupied": 37,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 230098290
+  },
+  {
+   "name": "Attock Hospital (Ptv) Limited",
+   "lat": 33.5542,
+   "lon": 73.080697,
+   "capacity": 15,
+   "occupied": 11,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 230405376
+  },
+  {
+   "name": "Hassan Clinic",
+   "lat": 33.60345,
+   "lon": 73.029053,
+   "capacity": 60,
+   "occupied": 21,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 230792274
+  },
+  {
+   "name": "Valley Clinic",
+   "lat": 33.604054,
+   "lon": 73.024275,
+   "capacity": 60,
+   "occupied": 31,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 230792287
+  },
+  {
+   "name": "Maryam Mamorial Hospital",
+   "lat": 33.603947,
+   "lon": 73.024568,
+   "capacity": 60,
+   "occupied": 21,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 230792289
+  },
+  {
+   "name": "Nusrat Hospital",
+   "lat": 33.603821,
+   "lon": 73.024688,
+   "capacity": 18,
+   "occupied": 6,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 231202008
+  },
+  {
+   "name": "Azmat Rashid",
+   "lat": 33.604085,
+   "lon": 73.024025,
+   "capacity": 60,
+   "occupied": 24,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 231202009
+  },
+  {
+   "name": "Al Syed Hospital Kidney Center",
+   "lat": 33.55923,
+   "lon": 73.087995,
+   "capacity": 34,
+   "occupied": 25,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 231288591
+  },
+  {
+   "name": "Basharat Hospital",
+   "lat": 33.558644,
+   "lon": 73.089386,
+   "capacity": 60,
+   "occupied": 29,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 231288593
+  },
+  {
+   "name": "Amjad Medical Center",
+   "lat": 33.61458,
+   "lon": 72.995878,
+   "capacity": 60,
+   "occupied": 36,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 231296885
+  },
+  {
+   "name": "Quaid-e-Azam International Hospital",
+   "lat": 33.625078,
+   "lon": 72.973032,
+   "capacity": 50,
+   "occupied": 27,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 235084098
+  },
+  {
+   "name": "Hearts International",
+   "lat": 33.589539,
+   "lon": 73.059452,
+   "capacity": 58,
+   "occupied": 22,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 236166896
+  },
+  {
+   "name": "NIH",
+   "lat": 33.686897,
+   "lon": 73.138653,
+   "capacity": 56,
+   "occupied": 20,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 260274365
+  },
+  {
+   "name": "FM Dental Clinic",
+   "lat": 33.725203,
+   "lon": 73.072737,
+   "capacity": 60,
+   "occupied": 23,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 263457301
+  },
+  {
+   "name": "Rawal Hospital",
+   "lat": 33.632435,
+   "lon": 73.12231,
+   "capacity": 14,
+   "occupied": 6,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 263829331
+  },
+  {
+   "name": "Islamabad Medical Complex",
+   "lat": 33.644691,
+   "lon": 73.170594,
+   "capacity": 60,
+   "occupied": 24,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 263922691
+  },
+  {
+   "name": "TB Hospital",
+   "lat": 33.626155,
+   "lon": 73.053452,
+   "capacity": 60,
+   "occupied": 38,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 263938546
+  },
+  {
+   "name": "\u0648\u06cc\u0644 \u0645\u06cc\u0688 \u06c1\u0633\u067e\u062a\u0627\u0644",
+   "lat": 33.664047,
+   "lon": 72.995949,
+   "capacity": 53,
+   "occupied": 24,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 391947342
+  },
+  {
+   "name": "Social Security Hospital",
+   "lat": 33.620815,
+   "lon": 73.0017,
+   "capacity": 13,
+   "occupied": 6,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 432916133
+  },
+  {
+   "name": "Jinnah Memorial Hospital",
+   "lat": 33.592467,
+   "lon": 73.065864,
+   "capacity": 24,
+   "occupied": 15,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 476484646
+  },
+  {
+   "name": "Isolation Hospital and Infectious Treatment Center (IHITC)",
+   "lat": 33.688581,
+   "lon": 73.149786,
+   "capacity": 29,
+   "occupied": 16,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 498929197
+  },
+  {
+   "name": "Golra Hospital",
+   "lat": 33.689697,
+   "lon": 72.975568,
+   "capacity": 41,
+   "occupied": 26,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 560495163
+  },
+  {
+   "name": "Cantonment Board Gen Hospital",
+   "lat": 33.598608,
+   "lon": 73.05032,
+   "capacity": 50,
+   "occupied": 28,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 686205092
+  },
+  {
+   "name": "Leprosy Hospital Rawalpindi",
+   "lat": 33.618571,
+   "lon": 73.072641,
+   "capacity": 33,
+   "occupied": 16,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 833358961
+  },
+  {
+   "name": "Al-Shifa Eye Hospital",
+   "lat": 33.560011,
+   "lon": 73.091935,
+   "capacity": 60,
+   "occupied": 27,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 995895934
+  },
+  {
+   "name": "\u0634\u0641\u06cc\u0639 \u0627\u0646\u0679\u0631\u0646\u06cc\u0634\u0646\u0644 \u06c1\u0633\u067e\u062a\u0627\u0644",
+   "lat": 33.5662,
+   "lon": 73.12987,
+   "capacity": 60,
+   "occupied": 32,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 996254508
+  },
+  {
+   "name": "Fauji Foundation Hospital",
+   "lat": 33.552325,
+   "lon": 73.095481,
+   "capacity": 29,
+   "occupied": 21,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 998136388
+  },
+  {
+   "name": "Vetnaria Pets Hospital",
+   "lat": 33.536943,
+   "lon": 73.155936,
+   "capacity": 45,
+   "occupied": 20,
+   "trauma": true,
+   "beds_from_osm": false,
+   "osm_id": 1476955088
+  },
+  {
+   "name": "\u0645\u0644\u0679\u0631\u06cc \u06c1\u0633\u067e\u062a\u0627\u0644",
+   "lat": 33.595661,
+   "lon": 73.044168,
+   "capacity": 39,
+   "occupied": 17,
+   "trauma": false,
+   "beds_from_osm": false,
+   "osm_id": 3094969
+  }
+ ]
+}

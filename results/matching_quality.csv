@@ -1,0 +1,16 @@
+batch,method,weighted_total_min,critical_eta_min,worst_eta_min
+2,greedy,83.598,14.026,16.902
+2,sorted_pairs,84.208,14.026,16.968
+2,hungarian,83.595,14.026,17.076
+4,greedy,173.068,12.826,20.085
+4,sorted_pairs,185.854,14.38,20.914
+4,hungarian,172.896,12.825,20.415
+6,greedy,256.514,12.137,23.492
+6,sorted_pairs,292.005,15.232,24.669
+6,hungarian,255.53,12.144,24.065
+8,greedy,333.958,12.516,24.761
+8,sorted_pairs,388.627,16.516,25.41
+8,hungarian,331.443,12.518,24.752
+12,greedy,495.724,12.272,26.446
+12,sorted_pairs,589.411,16.868,27.564
+12,hungarian,491.388,12.274,26.88
