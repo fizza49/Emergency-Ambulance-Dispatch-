@@ -24,6 +24,9 @@ from assignment.spatial import BruteIndex, GridIndex, KDTree
 OUT = ROOT / "results"
 NOW = 8.5 * 3600
 
+# Warm-up the CPU to prevent thermal throttling and OS background jitter
+def warm_up():
+    _ = [i**2 for i in range(1000000)]
 
 def save(name, header, rows):
     with open(OUT / (name + ".csv"), "w", newline="") as f:
@@ -60,7 +63,6 @@ def matching_quality(city, trials):
         data = {m: {"total": [], "critical": [], "worst": []} for m in METHODS}
         for t in range(trials):
             calls = city.incidents(n, seed=100 + t)
-            # Only force critical if n >= 4 to avoid 50% critical at n=2
             if n >= 4:
                 calls[0].severity = 1
             calls = sorted(calls, key=lambda c: (c.severity, c.id))
@@ -277,6 +279,11 @@ def main():
     OUT.mkdir(exist_ok=True)
     city = City(args.data)
     print("graph: %d nodes, %d directed edges" % (len(city.graph), len(city.graph.eu)))
+    
+    print("warming up CPU...", flush=True)
+    warm_up()
+    print("starting experiments...", flush=True)
+    
     steps = [("matching quality", lambda: matching_quality(city, trials)),
              ("stress test (scarcity)", lambda: stress_test(city, trials)),
              ("matching runtime", lambda: matching_runtime(trials)),
