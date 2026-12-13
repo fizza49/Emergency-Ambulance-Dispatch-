@@ -1,4 +1,4 @@
-# Person B: Dispatch and Assignment
+# Dispatch and Assignment
 
 Copy the contents of this zip into the root of Person A's project:
 
