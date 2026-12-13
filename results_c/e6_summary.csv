@@ -1,0 +1,10 @@
+measure,value
+events,99
+actions,detour=40;full=59
+mean_ms_repair,4.72
+mean_ms_full,6.919
+mean_settled_repair,866.1
+mean_settled_full,1129.8
+mean_eta_gap_pct_repair_vs_full,4.022
+max_eta_gap_pct_repair_vs_full,82.938
+mean_seconds_saved_vs_keeping_old_path,33.2
