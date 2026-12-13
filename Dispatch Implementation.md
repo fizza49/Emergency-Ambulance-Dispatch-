@@ -38,6 +38,6 @@ assign() changes state: chosen ambulances become EN_ROUTE and a hospital bed is 
 
 ## What is real and what is generated
 
-Roads, hospital locations and stations come from Person A's files. Check the "source"
+Roads, hospital locations and stations come from previous files. Check the "source"
 and "capacity_source" fields there: some bed counts are generated. Incidents and the
 number of ambulances are generated here with fixed seeds.
