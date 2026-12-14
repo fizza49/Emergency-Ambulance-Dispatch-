@@ -1,0 +1,7 @@
+measure,loglog_slope
+dijkstra,0.964
+astar,0.974
+bidirectional,0.905
+dispatch,0.931
+dijkstra_settled,0.974
+astar_settled,0.969
