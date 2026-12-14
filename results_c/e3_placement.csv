@@ -1,9 +1,0 @@
-pattern,placement,demand_covered_pct,mean_min_to_nearest_post,resp_mean_min,resp_p90_min,crit_mean_min,within_8min_pct,utilization_pct,decision_p95_s
-uniform,random posts,55.6,8.13,13.99,25.31,14.99,27.87,68.54,3.198
-uniform,real stations,26.93,11.21,17.58,29.78,17.56,14.74,73.53,1.77
-uniform,greedy,86.47,5.42,11.75,22.34,11.85,38.68,66.27,1.818
-uniform,greedy + local search,86.87,5.22,10.29,18.51,8.9,45.43,64.78,3.082
-clustered,random posts,67.27,7.33,11.56,20.15,9.64,38.6,57.19,1.761
-clustered,real stations,30.87,10.59,10.89,20.37,13.94,47.09,53.88,1.525
-clustered,greedy,91.93,4.77,10.7,18.9,11.6,40.07,50.95,1.546
-clustered,greedy + local search,91.93,4.77,10.47,17.21,9.27,41.3,50.89,1.953

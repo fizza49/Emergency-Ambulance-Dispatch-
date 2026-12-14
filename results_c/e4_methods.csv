@@ -1,4 +1,0 @@
-method,resp_mean_min,resp_p90_min,crit_mean_min,crit_p90_min,minor_mean_min,within_8min_pct,decision_mean_s,decision_p95_s
-greedy,12.27,19.41,10.44,14.02,13.32,31.81,3.322,6.629
-sorted_pairs,12.36,21.35,15.37,22.18,11.98,34.37,2.528,5.156
-hungarian,12.3,19.84,10.43,14.32,13.39,32.98,2.591,5.126
