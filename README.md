@@ -21,7 +21,7 @@ Everything is written in Python (numpy and matplotlib only) and runs on a laptop
 * **Spatial index** (brute force, uniform grid, k-d tree) to find candidate ambulances; only the nearest k = 5 are routed.
 * **Matching** of calls to ambulances by greedy, cheapest-pair-first, brute force or the **Hungarian algorithm** (default, optimal weighted total).
 * **Hospital selection** with bed capacity and a trauma constraint, and an ambulance state machine (available, en route, transporting, returning).
-* **Backlog planning** when calls outnumber ambulances (an NP-hard problem): exact dynamic programming up to 12 incidents and an insertion plus local-search heuristic.
+* **Backlog planning** when calls outnumber ambulances (an NP-hard problem): dynamic programming up to 12 incidents (near-optimal, since it keeps one partial route per state) and an insertion plus local-search heuristic. Used when `assign()` is called directly; the simulator serves waiting calls from the priority queue.
 
 **Pre-positioning, simulation and evaluation**
 * **Ambulance pre-positioning** (where to station N ambulances) as the NP-hard maximal covering problem: brute force, greedy with a (1 − 1/e) guarantee, lazy greedy and swap local search.
@@ -119,7 +119,7 @@ python scripts/experiments_dispatch.py --quick       # a few minutes
 python scripts/experiments_dispatch.py               # full run
 ```
 
-Pre-positioning, simulation and scaling experiments. Output goes to `results_c/`. Each command takes a few minutes, so the full set is split into steps:
+Pre-positioning, simulation and scaling experiments. Output goes to `results_c/`; the saved outputs of our own run are in `results/`. Each command takes a few minutes, so the full set is split into steps:
 
 ```
 python scripts/experiments_c.py --quick
@@ -140,7 +140,7 @@ Counts, coverage values and response times are deterministic (fixed seeds). Wall
 |---|---|
 | Matching | Hungarian beats greedy by up to 4.1 % on weighted total and gives critical patients the shortest ETA, in about 1 ms for a 32 × 32 batch |
 | Candidate pruning | the nearest k = 5 finds the fastest ambulance in 99 % of cases with a mean loss of 1.4 s and 4 times fewer router calls |
-| Backlog (NP-hard) | exact up to 10 incidents in 77 ms; heuristic up to 20 incidents in 7 ms, within 5 % of optimal at 10 incidents |
+| Backlog (NP-hard) | dynamic programming handles 10 incidents in 77 ms; the heuristic handles 20 in 7 ms, with cost within 5 % of the dynamic programming result at 10 incidents |
 | Routing | A* answers a query in about 4 ms on the real network; work grows linearly with graph size up to about 100 000 nodes |
 | Pre-positioning | greedy + local search covers 87–92 % of demand within 8 min, within 3.1 % of the exact optimum on every instance that could be solved |
 | Simulation | under uniform demand, optimised posts lower the mean response time from 17.6 to 10.3 min against the 7 real stations; no clear gain under clustered demand |
@@ -160,7 +160,7 @@ They cover the Hungarian algorithm against brute force, spatial indexes against 
 
 ## Data
 
-The `data/` folder holds an OpenStreetMap extract: roads (nodes, edges, road classes, speeds), hospitals (135 entries, 110 remain after filtering out clinics and similar places) and ambulance stations (7 stations on 6 distinct road nodes). Some hospital bed counts are estimated (see the `source` fields in the files). Incidents, fleet sizes, scene and handover times and bed stays are generated with fixed seeds.
+The `data/` folder holds an OpenStreetMap extract: roads (nodes, edges, road classes, speeds), hospitals (135 entries, 110 remain after filtering out clinics and similar places) and ambulance stations (7 stations on 6 distinct road nodes). All hospital bed counts are estimated (`beds_from_osm` is false for every entry). Incidents, fleet sizes, scene and handover times and bed stays are generated with fixed seeds.
 
 ## Design decisions in short
 
@@ -181,4 +181,4 @@ The `data/` folder holds an OpenStreetMap extract: roads (nodes, edges, road cla
 
 * [Hareem Fatima](https://github.com/HareemFatima5)       
 * [Misbah Shaheen](https://github.com/Misbah-shaheen)      
-* [Fizza Kashif](https://github.com/fizza49) 
+* [Fizza Kashif](https://github.com/fizza49)
